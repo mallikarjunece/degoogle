@@ -163,6 +163,7 @@ These Firefox extensions can help prevent connections to Google domains and also
   - [Sync](https://www.sync.com) - End-to-end encrypted Google Drive/Dropbox replacement.
   - [JottaCloud](https://jottacloud.com/en/) - **9-eyes** - Norway based cloud storage provider with free and paid plans. Thanks @mynamesleon
   - [Armored](https://armored.net/) - **9-eyes** - Nextcloud instance hosted by Epik.com. Paid plans with 30-day trial. Servers in a "secure bunker" in Norway. Supports other Nextcloud features such as Nextcloud Talk.
+  - [InlineStyle](https://www.inlinestyle.it/) - **EU** - Open source, ad-free cloud in Europe (self-hosted on Hetzner servers in Germany) for files, docs, photos, video, music, email, games and personal websites.
   - *Editor note: I'm not including MEGA. I do not recommend MEGA. It's far too controversial and far too difficult to figure out who actually owns the service. Also, it's a 5-eyes.*
 - Hangouts (instant messaging)
   - [Signal](https://signal.org/) - Whistleblower and privacy advocate Edward Snowden recommends Signal.
